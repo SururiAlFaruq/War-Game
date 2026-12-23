@@ -1,0 +1,16 @@
+{
+  "name": "War Squad",
+  "short_name": "War",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "boss_red.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
